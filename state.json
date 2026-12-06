@@ -2,18 +2,6 @@
  "big_pending": {},
  "errors": [
   {
-   "at": "2026-12-04T08:25:38Z",
-   "msg": "YouTube video H_nvlU7Qgdg: ERROR: [youtube] H_nvlU7Qgdg: This content isn’t available."
-  },
-  {
-   "at": "2026-12-04T17:27:25Z",
-   "msg": "https://spidyiq.vercel.app/course/9854/English: list failed: 402 Client Error: Payment Required for url: https://spidyiq.vercel.app/course/9854/English"
-  },
-  {
-   "at": "2026-12-04T17:27:55Z",
-   "msg": "https://examhint.com/p/7/video-lectures-In-Hindi-for-competitive-exams: list failed: HTTPSConnectionPool(host='examhint.com', port=443): Max retries exceeded with url: /p/7/video-lectures-In-Hindi-for-competitive-exams (Caused by ConnectTimeoutError(<HTTPSConnection(host='examhint.com', port=443) at 0x738d4b2aca70>, 'Connection to examhint.com timed out. (connect timeout=30)'))"
-  },
-  {
    "at": "2026-12-04T17:28:02Z",
    "msg": "YouTube video H_nvlU7Qgdg: ERROR: [youtube] H_nvlU7Qgdg: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies"
   },
@@ -80,6 +68,18 @@
   {
    "at": "2026-12-06T13:31:37Z",
    "msg": "YouTube video -nXPnDJ_-V8: ERROR: [youtube] -nXPnDJ_-V8: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies"
+  },
+  {
+   "at": "2026-12-06T21:30:22Z",
+   "msg": "getUpdates: getUpdates: 401 Unauthorized"
+  },
+  {
+   "at": "2026-12-06T21:30:23Z",
+   "msg": "https://spidyiq.vercel.app/course/9854/English: list failed: 402 Client Error: Payment Required for url: https://spidyiq.vercel.app/course/9854/English"
+  },
+  {
+   "at": "2026-12-06T21:31:45Z",
+   "msg": "YouTube video -nXPnDJ_-V8: ERROR: [youtube] -nXPnDJ_-V8: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies"
   }
  ],
  "fails": {
@@ -101,7 +101,7 @@
   ]
  },
  "last_result": "0 bheji, 2 fail, 0 badi files ruki (files: 0, YouTube links: 0)",
- "last_sync": "2026-12-06T13:31:37Z",
+ "last_sync": "2026-12-06T21:31:45Z",
  "offset": 959581388,
  "routing": "videos → main channel, baaki files → main channel",
  "sent": {
