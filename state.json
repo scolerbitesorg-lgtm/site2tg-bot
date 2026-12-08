@@ -2,18 +2,6 @@
  "big_pending": {},
  "errors": [
   {
-   "at": "2026-12-05T23:18:02Z",
-   "msg": "YouTube video VQuKqIaZdBk: ERROR: [youtube] VQuKqIaZdBk: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies"
-  },
-  {
-   "at": "2026-12-06T04:00:39Z",
-   "msg": "getUpdates: getUpdates: 401 Unauthorized"
-  },
-  {
-   "at": "2026-12-06T04:00:40Z",
-   "msg": "https://spidyiq.vercel.app/course/9854/English: list failed: 402 Client Error: Payment Required for url: https://spidyiq.vercel.app/course/9854/English"
-  },
-  {
    "at": "2026-12-06T04:01:48Z",
    "msg": "YouTube video -nXPnDJ_-V8: ERROR: [youtube] -nXPnDJ_-V8: Video unavailable. This content isn’t available."
   },
@@ -80,6 +68,18 @@
   {
    "at": "2026-12-08T03:13:16Z",
    "msg": "YouTube video x3cqWxknslE: ERROR: [youtube] x3cqWxknslE: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies"
+  },
+  {
+   "at": "2026-12-08T14:26:50Z",
+   "msg": "getUpdates: getUpdates: 401 Unauthorized"
+  },
+  {
+   "at": "2026-12-08T14:26:51Z",
+   "msg": "https://spidyiq.vercel.app/course/9854/English: list failed: 402 Client Error: Payment Required for url: https://spidyiq.vercel.app/course/9854/English"
+  },
+  {
+   "at": "2026-12-08T14:28:17Z",
+   "msg": "YouTube video ANC78EaCO2I: ERROR: [youtube] ANC78EaCO2I: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies"
   }
  ],
  "fails": {
@@ -101,7 +101,7 @@
   ]
  },
  "last_result": "0 bheji, 2 fail, 0 badi files ruki (files: 0, YouTube links: 0)",
- "last_sync": "2026-12-08T03:13:16Z",
+ "last_sync": "2026-12-08T14:28:17Z",
  "offset": 959581388,
  "routing": "videos → main channel, baaki files → main channel",
  "sent": {
@@ -176,6 +176,11 @@
  "sync_requested": false,
  "youtube_pending": {
   "site:examhint.com/p/7/video-lectures-In-Hindi-for-competitive-exams": [
+   {
+    "id": "ANC78EaCO2I",
+    "title": "[SEO title for 8 December 2026 Current Affairs | Daily Current Affairs in Hindi and English | Today Current Affairs Video Lecture]",
+    "url": "https://www.youtube.com/watch?v=ANC78EaCO2I"
+   },
    {
     "id": "x3cqWxknslE",
     "title": "[SEO title for 7 December 2026 Current Affairs | Daily Current Affairs in Hindi and English | Today Current Affairs Video Lecture7]",
