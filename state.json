@@ -2,22 +2,6 @@
  "big_pending": {},
  "errors": [
   {
-   "at": "2026-12-21T08:56:29Z",
-   "msg": "YouTube video 2Er0eEG5xFE: ERROR: [youtube] 2Er0eEG5xFE: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies"
-  },
-  {
-   "at": "2026-12-21T18:57:47Z",
-   "msg": "getUpdates: getUpdates: 401 Unauthorized"
-  },
-  {
-   "at": "2026-12-21T18:57:48Z",
-   "msg": "https://videoclasses.vercel.app/: list failed: 402 Client Error: Payment Required for url: https://videoclasses.vercel.app/"
-  },
-  {
-   "at": "2026-12-21T18:59:13Z",
-   "msg": "YouTube video 2Er0eEG5xFE: ERROR: [youtube] 2Er0eEG5xFE: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies"
-  },
-  {
    "at": "2026-12-22T01:25:51Z",
    "msg": "getUpdates: getUpdates: 401 Unauthorized"
   },
@@ -80,6 +64,22 @@
   {
    "at": "2026-12-23T01:47:10Z",
    "msg": "YouTube video kdrriMhvxi4: ERROR: [youtube] kdrriMhvxi4: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies"
+  },
+  {
+   "at": "2026-12-23T07:54:37Z",
+   "msg": "getUpdates: getUpdates: 401 Unauthorized"
+  },
+  {
+   "at": "2026-12-23T07:54:37Z",
+   "msg": "https://videoclasses.vercel.app/: list failed: 402 Client Error: Payment Required for url: https://videoclasses.vercel.app/"
+  },
+  {
+   "at": "2026-12-23T07:55:08Z",
+   "msg": "https://examhint.com/p/7/video-lectures-In-Hindi-for-competitive-exams: list failed: HTTPSConnectionPool(host='examhint.com', port=443): Max retries exceeded with url: /p/7/video-lectures-In-Hindi-for-competitive-exams (Caused by ConnectTimeoutError(<HTTPSConnection(host='examhint.com', port=443) at 0x7f3e949c6ea0>, 'Connection to examhint.com timed out. (connect timeout=30)'))"
+  },
+  {
+   "at": "2026-12-23T07:55:14Z",
+   "msg": "YouTube video kdrriMhvxi4: ERROR: [youtube] kdrriMhvxi4: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies"
   }
  ],
  "fails": {
@@ -101,7 +101,7 @@
   ]
  },
  "last_result": "0 bheji, 3 fail, 0 badi files ruki (files: 0, YouTube links: 0)",
- "last_sync": "2026-12-23T01:47:10Z",
+ "last_sync": "2026-12-23T07:55:14Z",
  "offset": 959581388,
  "routing": "videos → main channel, baaki files → main channel",
  "sent": {
